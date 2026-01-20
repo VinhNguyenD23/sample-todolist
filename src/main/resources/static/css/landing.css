@@ -1,0 +1,41 @@
+:root {
+  --bg: #f4f1ea;
+  --panel: #ffffff;
+  --ink: #1b1a17;
+  --muted: #5e5a52;
+  --accent: #0f6b62;
+  --accent-strong: #0b4f49;
+  --line: #e5dfd6;
+}
+
+body {
+  font-family: "Archivo", sans-serif;
+  color: var(--ink);
+  background-color: var(--bg);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><rect width='120' height='120' fill='none'/><circle cx='6' cy='6' r='1' fill='%23d9d2c7'/><circle cx='60' cy='60' r='1.5' fill='%23d0c8bd'/><circle cx='100' cy='20' r='1' fill='%23d9d2c7'/></svg>");
+}
+
+.font-display {
+  font-family: "Fraunces", serif;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  animation: reveal 0.7s ease-out forwards;
+}
+
+@keyframes reveal {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    animation: none;
+    opacity: 1;
+    transform: none;
+  }
+}

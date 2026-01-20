@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <div
+      th:fragment="modal"
+      id="todo-modal"
+      class="fixed inset-0 z-40 hidden items-center justify-center bg-black/30 px-4"
+    >
+      <div class="w-full max-w-md rounded-3xl border border-[color:var(--line)] bg-white p-6 shadow-lg">
+        <div class="flex items-center justify-between">
+          <h2 class="text-lg font-semibold">New task</h2>
+          <button id="todo-modal-close" class="text-xs uppercase tracking-[0.2em] text-[color:var(--muted)]">Close</button>
+        </div>
+        <form id="todo-form" class="mt-5 space-y-4">
+          <div class="space-y-2">
+            <label class="text-xs uppercase tracking-[0.2em] text-[color:var(--muted)]" for="todo-title">Title</label>
+            <input
+              id="todo-title"
+              name="title"
+              class="w-full rounded-2xl border border-[color:var(--line)] bg-white px-4 py-3 text-sm focus:border-[color:var(--accent)] focus:outline-none"
+              placeholder="Write a task title"
+              type="text"
+              required
+            />
+          </div>
+          <div class="space-y-2">
+            <label class="text-xs uppercase tracking-[0.2em] text-[color:var(--muted)]" for="todo-desc">Description</label>
+            <textarea
+              id="todo-desc"
+              name="description"
+              class="min-h-[96px] w-full rounded-2xl border border-[color:var(--line)] bg-white px-4 py-3 text-sm focus:border-[color:var(--accent)] focus:outline-none"
+              placeholder="Optional details"
+            ></textarea>
+          </div>
+          <div class="space-y-2">
+            <label class="text-xs uppercase tracking-[0.2em] text-[color:var(--muted)]" for="todo-status">Status</label>
+            <select
+              id="todo-status"
+              name="status"
+              class="w-full rounded-2xl border border-[color:var(--line)] bg-white px-4 py-3 text-sm focus:border-[color:var(--accent)] focus:outline-none"
+            >
+              <option value="TODO">TODO</option>
+              <option value="READY">READY</option>
+              <option value="IN_PROGRESS">IN PROGRESS</option>
+              <option value="IN_REVIEW">IN REVIEW</option>
+              <option value="IN_TEST">IN TEST</option>
+              <option value="DONE">DONE</option>
+              <option value="BLOCK">BLOCK</option>
+            </select>
+          </div>
+          <div class="flex items-center justify-end gap-3 pt-2">
+            <button type="button" id="todo-cancel" class="rounded-full border border-[color:var(--line)] px-5 py-2 text-xs font-semibold text-[color:var(--muted)]">Cancel</button>
+            <button type="submit" class="rounded-full bg-[color:var(--accent)] px-5 py-2 text-xs font-semibold text-white transition hover:bg-[color:var(--accent-strong)]">Create</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>

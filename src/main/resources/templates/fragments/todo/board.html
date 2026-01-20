@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <section th:fragment="board" class="mt-8">
+      <div class="overflow-x-auto pb-3">
+        <div class="grid min-w-[1120px] grid-cols-7 gap-4">
+          <div th:each="status : ${todoColumns}">
+            <div th:replace="~{fragments/todo/column :: column(${status})}"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

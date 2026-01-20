@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todolist - Board</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=Fraunces:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/css/todo.css" />
+  </head>
+  <body class="min-h-screen">
+    <div th:replace="~{fragments/layout :: siteHeader}"></div>
+
+    <main class="mx-auto max-w-6xl px-6 pb-16 pt-6">
+      <div th:replace="~{fragments/todo/toolbar :: toolbar}"></div>
+      <div th:replace="~{fragments/todo/board :: board}"></div>
+      <div th:replace="~{fragments/todo/modal :: modal}"></div>
+    </main>
+
+    <div th:replace="~{fragments/layout :: siteFooter}"></div>
+
+    <script src="/js/todo.js"></script>
+  </body>
+</html>

@@ -1,0 +1,20 @@
+:root {
+  --bg: #f4f1ea;
+  --panel: #ffffff;
+  --ink: #1b1a17;
+  --muted: #5e5a52;
+  --accent: #0f6b62;
+  --accent-strong: #0b4f49;
+  --line: #e5dfd6;
+}
+
+body {
+  font-family: "Archivo", sans-serif;
+  color: var(--ink);
+  background-color: var(--bg);
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'><rect width='120' height='120' fill='none'/><circle cx='12' cy='18' r='1.2' fill='%23d9d2c7'/><circle cx='68' cy='52' r='1.4' fill='%23d0c8bd'/><circle cx='94' cy='96' r='1.2' fill='%23d9d2c7'/></svg>");
+}
+
+.font-display {
+  font-family: "Fraunces", serif;
+}

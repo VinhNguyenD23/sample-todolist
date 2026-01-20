@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <div
+      th:fragment="card(todo)"
+      class="todo-card cursor-move rounded-2xl border border-[color:var(--line)] bg-white p-3"
+      draggable="true"
+      th:attr="data-id=${todo.id},data-status=${todo.status}"
+    >
+      <p class="text-sm font-semibold" th:text="${todo.title}">Task title</p>
+      <p class="mt-2 text-xs text-[color:var(--muted)]" th:if="${todo.description}" th:text="${todo.description}">Description</p>
+    </div>
+  </body>
+</html>

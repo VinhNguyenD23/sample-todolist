@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <div th:fragment="heroLeft" class="space-y-6">
+      <p class="reveal text-sm uppercase tracking-[0.3em] text-[color:var(--muted)]" style="animation-delay: 40ms">
+        Clear daily planning
+      </p>
+      <h1 class="font-display reveal text-4xl leading-tight md:text-5xl lg:text-6xl" style="animation-delay: 120ms">
+        One place for everything that matters today.
+      </h1>
+      <p class="reveal text-base text-[color:var(--muted)] md:text-lg" style="animation-delay: 200ms">
+        Todolist helps you design a structured day, track progress, and keep a steady pace without visual noise.
+      </p>
+      <div class="reveal flex flex-col gap-3 sm:flex-row" style="animation-delay: 280ms">
+        <a
+          class="rounded-full bg-[color:var(--accent)] px-6 py-3 text-center text-sm font-semibold text-white transition hover:bg-[color:var(--accent-strong)]"
+          th:href="@{/login}"
+        >
+          Create your workspace
+        </a>
+        <a
+          class="rounded-full border border-[color:var(--line)] px-6 py-3 text-center text-sm font-semibold text-[color:var(--ink)] transition hover:border-[color:var(--ink)]"
+          href="#workflow"
+        >
+          See how it works
+        </a>
+      </div>
+      <div class="reveal flex flex-wrap gap-6 text-xs text-[color:var(--muted)]" style="animation-delay: 340ms">
+        <span>Multi-device sync</span>
+        <span>Smart reminders</span>
+        <span>Weekly reports</span>
+      </div>
+    </div>
+  </body>
+</html>

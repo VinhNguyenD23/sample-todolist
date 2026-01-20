@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="vi" xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <div
+      th:fragment="column(status)"
+      class="todo-column rounded-3xl border border-[color:var(--line)] bg-[color:var(--panel)] p-4"
+      th:attr="data-status=${status}"
+    >
+      <div class="flex items-center justify-between border-b border-[color:var(--line)] pb-3">
+        <div>
+          <p class="text-xs uppercase tracking-[0.25em] text-[color:var(--muted)]" th:text="${todoColumnLabels.get(status)}">TODO</p>
+          <p class="mt-2 text-xs text-[color:var(--muted)]">
+            <span class="todo-count" th:text="${#lists.size(todoByStatus.get(status))}">0</span> items
+          </p>
+        </div>
+      </div>
+      <div class="todo-list mt-4 space-y-3">
+        <div th:each="todo : ${todoByStatus.get(status)}">
+          <div th:replace="~{fragments/todo/card :: card(${todo})}"></div>
+        </div>
+        <div class="todo-empty rounded-2xl border border-dashed border-[color:var(--line)] px-3 py-4 text-center text-xs text-[color:var(--muted)]"
+          th:if="${#lists.isEmpty(todoByStatus.get(status))}">
+          No items
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

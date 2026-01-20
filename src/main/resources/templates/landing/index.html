@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Todolist - Plan your day with clarity</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&family=Fraunces:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/css/landing.css" />
+    </head>
+  <body class="min-h-screen">
+    <div th:replace="~{fragments/layout :: siteHeader}"></div>
+
+    <main class="mx-auto max-w-6xl px-6 pb-20 pt-8">
+      <section class="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr]">
+        <div th:replace="~{fragments/landing/hero-left :: heroLeft}"></div>
+        <div th:replace="~{fragments/landing/hero-right :: heroRight}"></div>
+      </section>
+
+      <div th:replace="~{fragments/landing/features :: features}"></div>
+
+      <section id="workflow" class="mt-20 grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
+        <div th:replace="~{fragments/landing/workflow-left :: workflowLeft}"></div>
+        <div th:replace="~{fragments/landing/workflow-right :: workflowRight}"></div>
+      </section>
+
+      <section id="pricing" class="mt-20 rounded-3xl border border-[color:var(--line)] bg-white p-10">
+        <div class="grid gap-10 lg:grid-cols-[1.2fr_0.8fr]">
+          <div th:replace="~{fragments/landing/pricing-left :: pricingLeft}"></div>
+          <div th:replace="~{fragments/landing/pricing-right :: pricingRight}"></div>
+        </div>
+      </section>
+    </main>
+
+    <div th:replace="~{fragments/layout :: siteFooter}"></div>
+  </body>
+</html>

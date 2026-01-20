@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+  <body>
+    <div th:fragment="loginLeft" class="reveal flex-1 space-y-6" style="animation-delay: 80ms">
+      <a class="text-sm text-[color:var(--muted)] hover:text-[color:var(--ink)]" th:href="@{/}">
+        <- Back to landing
+      </a>
+      <h1 class="font-display text-4xl md:text-5xl">Welcome back.</h1>
+      <p class="text-base text-[color:var(--muted)] md:text-lg">
+        Start your day with a clear list. Log in to keep priorities in focus and keep a steady pace.
+      </p>
+      <div class="rounded-3xl border border-[color:var(--line)] bg-[#faf8f4] p-6 text-sm">
+        <p class="text-xs uppercase tracking-[0.3em] text-[color:var(--muted)]">Today</p>
+        <p class="mt-3 text-lg font-semibold">You have 3 important tasks</p>
+        <div class="mt-4 space-y-2 text-[color:var(--muted)]">
+          <div class="flex items-center justify-between border-b border-[color:var(--line)] pb-2">
+            <span>Review sprint plan</span>
+            <span>09:00</span>
+          </div>
+          <div class="flex items-center justify-between border-b border-[color:var(--line)] pb-2">
+            <span>Improve onboarding flow</span>
+            <span>11:30</span>
+          </div>
+          <div class="flex items-center justify-between">
+            <span>Summarize customer feedback</span>
+            <span>15:00</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
